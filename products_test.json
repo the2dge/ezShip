@@ -207,15 +207,6 @@
     "category": "乾果"
   },
   {
-    "id": "C006",
-    "name": "黃金葡萄乾",
-    "pricing": "[{\"size\":\"半斤(300g)\",\"price\":180},{\"size\":\"1斤(600g)\",\"price\":350}]",
-    "imgUrl": "",
-    "imgUrls": "[\"https://mrbeana1200.s3.ap-northeast-2.amazonaws.com/bean0629/grapes_gold.jpg\"]",
-    "title": "",
-    "category": "乾果"
-  },
-  {
     "id": "C008",
     "name": "椰棗",
     "pricing": "[{\"price\":250,\"size\":\"半斤(300g)\"},{\"price\":475,\"size\":\"1斤(600g)\"}]",
