@@ -371,7 +371,7 @@
   {
     "id": "D006",
     "name": "海苔杏仁片",
-    "pricing": "[{\"size\":\"半斤(300g)\",\"price\":400},{\"price\":780,\"size\":\"1斤(600g)\"}]",
+    "pricing": "[{\"price\":400,\"size\":\"半斤(300g)\"},{\"size\":\"1斤(600g)\",\"price\":750}]",
     "imgUrl": "",
     "imgUrls": "[\"https://mrbeana1200.s3.ap-northeast-2.amazonaws.com/bean0629/almond_seaweed.jpg\"]",
     "title": "",
